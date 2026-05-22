@@ -1,0 +1,16 @@
+{
+  "name": "SleepTune",
+  "short_name": "SleepTune",
+  "description": "Ứng dụng nghe nhạc thư giãn",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#4c1d95",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png"
+    }
+  ]
+}

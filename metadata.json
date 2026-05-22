@@ -1,0 +1,6 @@
+{
+  "name": "SleepTune Timer",
+  "description": "Ứng dụng phát nhạc thư giãn với tính năng danh sách phát (playlist) định sẵn và hẹn giờ tắt tự động, giúp bạn dễ dàng đi vào giấc ngủ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
